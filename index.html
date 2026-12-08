@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pricing-section">
+
+        <h1>Choose Your Perfect Plan</h1>
+        <p class="subtitle">
+            Simple pricing for everyone. Choose the plan that works for you.
+        </p>
+
+        <!-- Billing Toggle -->
+        <div class="billing-toggle">
+            <button id="monthly" class="active" aria-pressed="true">
+                Monthly
+            </button>
+
+            <button id="yearly" aria-pressed="false">
+                Yearly
+            </button>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+            <article class="card">
+                <h2>Starter</h2>
+                <p class="description">Perfect for beginners</p>
+
+                <h3 class="price"
+                    data-monthly="199"
+                    data-yearly="1910">₹199</h3>
+
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>✔ Basic Features</li>
+                    <li>✔ 5 Projects</li>
+                    <li>✔ Email Support</li>
+                    <li>✔ 5 GB Storage</li>
+                    <li>✔ Basic Analytics</li>
+                </ul>
+
+                <button class="plan-button">Get Started</button>
+            </article>
+
+
+            <!-- Pro Plan -->
+            <article class="card popular">
+
+                <span class="ribbon">MOST POPULAR</span>
+
+                <h2>Pro</h2>
+                <p class="description">Best for professionals</p>
+
+                <h3 class="price"
+                    data-monthly="499"
+                    data-yearly="4790">₹499</h3>
+
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>✔ All Starter Features</li>
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ 50 GB Storage</li>
+                    <li>✔ Advanced Analytics</li>
+                </ul>
+
+                <button class="plan-button">Get Started</button>
+            </article>
+
+
+            <!-- Team Plan -->
+            <article class="card">
+                <h2>Team</h2>
+                <p class="description">Perfect for growing teams</p>
+
+                <h3 class="price"
+                    data-monthly="999"
+                    data-yearly="9590">₹999</h3>
+
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>✔ All Pro Features</li>
+                    <li>✔ Team Collaboration</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ 100 GB Storage</li>
+                    <li>✔ Custom Reports</li>
+                </ul>
+
+                <button class="plan-button">Get Started</button>
+            </article>
+
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
